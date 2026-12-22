@@ -1,3 +1,4 @@
+<p>
 <a href="https://saadz-khan.github.io">
   <picture>
     <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-dark-small.svg">
@@ -6,6 +7,7 @@
     <img src="assets/hero-light.svg" width="880" alt="I build software that shows its work. Four results: document extraction 3.1 times faster with identical answers; 213 of 213 records restored after a data fault; 62 of 74 unseen documents reproduced exactly by an AI pilot; average LLM success falling from 99% to 50% once coding problems are new.">
   </picture>
 </a>
+</p>
 
 I'm Saad, a software engineer in Calgary. I build backend and applied AI systems that people rely on at work, and I research how far an AI's answers can be trusted. [How each number was measured, and what it doesn't show →](https://saadz-khan.github.io)
 
