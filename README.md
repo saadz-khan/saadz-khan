@@ -16,7 +16,7 @@ MSc Computer Science, University of Calgary, April 2027 · open to full-time sof
 ### Selected work
 
 - **[Documents that cite their source](https://saadz-khan.github.io/engineering/#extraction)** · Innobridge. Reads mortgage PDFs from 8 Canadian banks, shows the page behind every value, and leaves a blank when no document supports one.
-- **[Analytics where the LLM never writes SQL](https://saadz-khan.github.io/engineering/#analytics)** · Innobridge. The model proposes what to look up and ordinary code decides. It never sees a client record.
+- **[Six attacks on an AI's database access](https://saadz-khan.github.io/notes/read-only-is-not-a-safety-plan/)** · my own experiment, open source. A read-only login let five of six hostile queries through. The design where the model never writes SQL let none through.
 - **[LLMs ace the problems they've seen](https://saadz-khan.github.io/work/beyond-answer-engines/)** · ICSE-SEET 2026, first author. Four models solve at least 97.5% of well-known coding problems, but only 34–70% of newer ones.
 - **[Solar power, from sensor to forecast](https://saadz-khan.github.io/work/solar-forecasting/)** · Frontiers in Physics 2024, first author. Sensor nodes on a 2 kW array, a load controller, and forecasts that retrained every week.
 - **[A scanned room you can rearrange](https://saadz-khan.github.io/research/)** · MSc thesis, under review. Turns a 3D scan into separate objects that can each be moved, on a CPU alone.
@@ -29,6 +29,10 @@ MSc Computer Science, University of Calgary, April 2027 · open to full-time sof
 
 ### Writing
 
-[AI is taking the practice problems](https://saadz-khan.github.io/notes/ai-is-taking-the-practice-problems/) · [AI burnout is a queueing problem](https://saadz-khan.github.io/notes/ai-burnout-is-a-queue/) · [How sure is 47 out of 100?](https://saadz-khan.github.io/notes/how-sure-is-47-out-of-100/)
+- **[Read-only is not a safety plan](https://saadz-khan.github.io/notes/read-only-is-not-a-safety-plan/)**: what each layer between an AI and your database stops, with a checklist
+- **[Before you trust an eval score](https://saadz-khan.github.io/notes/before-you-trust-an-eval-score/)**: six checks for leaked answers, broken graders and noise
+- **[How sure is 47 out of 100?](https://saadz-khan.github.io/notes/how-sure-is-47-out-of-100/)**: tell a real difference from luck, with fewer test cases
+
+[All guides and essays](https://saadz-khan.github.io/notes/)
 
 <sub>Python · PHP/Laravel · TypeScript · React/Next.js · FastAPI · SQL/MySQL · PyTorch · Docker · GitHub Actions</sub>
