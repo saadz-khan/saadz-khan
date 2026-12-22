@@ -7,7 +7,7 @@ Graduating April 2027 · open to full-time software roles in Canada
 
 #### What I work on
 
-- **Backend.** Production services at [Innobridge](https://saadz-khan.github.io/engineering/), a legal-tech company: document extraction, analytics, client intake and a sales CRM. Before that, a FastAPI service that generates Excel practice workbooks.
+- **Backend.** Production services at [Innobridge](https://saadz-khan.github.io/engineering/), a legal-tech company: document extraction, analytics, a sales CRM and security hardening. Before that, a FastAPI service that generates Excel practice workbooks.
 - **Machine learning.** Vision, language and forecasting projects for 30+ freelance clients (Top Rated Plus on Upwork), then a year building image and video generation pipelines at POIETO.
 - **Research.** How far LLM coding scores can be trusted ([ICSE-SEET 2026](https://doi.org/10.1145/3786580.3786972)), quantum against classical forecasting ([Frontiers in Physics 2024](https://doi.org/10.3389/fphy.2024.1439180)), and an MSc thesis on 3D scenes you can rearrange, under review.
 - **Front end.** React and Next.js products, [innobridge.ca](https://innobridge.ca/), and a [portfolio](https://saadz-khan.github.io) written by hand with no framework.
