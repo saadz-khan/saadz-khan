@@ -1,8 +1,7 @@
 <p>
 <a href="https://saadz-khan.github.io">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-dark-small.svg">
-    <source media="(max-width: 600px)" srcset="assets/hero-light-small.svg">
+    <source media="(max-width: 600px)" srcset="assets/hero-small.svg">
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
     <img src="assets/hero-light.svg" width="880" alt="I build software that shows its work. Four results: document extraction 3.1 times faster with identical answers; 213 of 213 records restored after a data fault; 62 of 74 unseen documents reproduced exactly by an AI pilot; average LLM success falling from 99% to 50% once coding problems are new.">
   </picture>
