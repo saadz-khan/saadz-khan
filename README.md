@@ -15,10 +15,12 @@ Software & AI Engineer at Innobridge · MSc Computer Science, University of Calg
 
 | | What it does | Result |
 |---|---|---|
+| **[Will I make my bus?](https://saadz-khan.github.io/work/will-i-make-my-bus/)**<br>[code](https://github.com/saadz-khan/will-i-make-my-bus) | Tells Calgary riders when to leave and how likely they are to be on time | 60,000 requests a second on simulated servers, none failed |
 | **[Mortgage-document extraction](https://saadz-khan.github.io/engineering/#extraction)**<br>Innobridge, in production | Fills a land-title form from bank PDFs and shows the page behind each value | 8 banks supported, 3.1× faster with identical answers |
 | **[TraceIQ](https://saadz-khan.github.io/work/traceiq/)**<br>[live demo](https://saadz-khan.github.io/TraceIQ/) | Names the service that caused an outage and shows the evidence | Right first in 94% of 887 recorded failures; a published method gets 36% |
-| **[Will I make my bus?](https://saadz-khan.github.io/work/will-i-make-my-bus/)**<br>[code](https://github.com/saadz-khan/will-i-make-my-bus) | Tells Calgary riders when to leave and how likely they are to be on time | 60,000 requests a second on simulated servers, none failed |
-| **[Legal document editor](https://saadz-khan.github.io/engineering/#editor)**<br>Innobridge, released 2026 | Edits, compares and comments on generated legal letters | [Try a small version](https://saadz-khan.github.io/engineering/#try-editor) |
+| **[Six attacks on an AI’s database access](https://saadz-khan.github.io/notes/read-only-is-not-a-safety-plan/)**<br>[code and tests](https://github.com/saadz-khan/saadz-khan.github.io/tree/main/labs) | Runs six hostile queries against five ways of giving a language model data | A read-only login let 5 through; a checked form let none through |
+
+Step-by-step walkthroughs, live demos and the problems behind each one are on the **[portfolio](https://saadz-khan.github.io)**.
 
 ### Research
 
